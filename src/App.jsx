@@ -14,11 +14,12 @@ function App() {
     { dataDay: "sabado", hora: "19:30h", dia: "Sábado", titulo:"Culto Jovem", matutino: "6:00h-7:00h  Matutino" },
     {
       dataDay: "domingo", hora: "9:00h", dia: "Domingo - Manhã", titulo: "Não Haverá EBD", featured: true,
-      /*extras: [
-        { label: "Dir", valor: "Mis. Jailda " },
+      extras: [
+        /*{ label: "Dir", valor: "Mis. Jailda " },
         { label: "Estudo/Templo", valor: "Junior.N" },
-        { label: "Discipulado", valor: "Mis.Jailda" },
-      ]*/
+        { label: "Discipulado", valor: "Mis.Jailda" },*/
+        {label: "9:00- Batismo e Ceia na Sede"}
+      ]
     },
     {
       dataDay: "domingo-noite", hora: "19:00h", dia: "Domingo - Noite", titulo: "Culto de Celebração", featured: true,
