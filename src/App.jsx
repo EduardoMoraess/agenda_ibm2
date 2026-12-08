@@ -54,7 +54,7 @@ function App() {
         </div>
         <h1>IBM do Ipsep</h1>
         <p className="subtitle">Agenda Semanal</p>
-        <div className="date-badge">30/11 a 06/12</div>
+        <div className="date-badge">07/12 a 13/12</div>
       </header>
 
       <main className="container">
