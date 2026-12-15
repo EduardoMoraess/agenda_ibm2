@@ -1,3 +1,4 @@
+
 import './App.css';
 import logoIBM from './assets/logoIBM.png';
 import AgendaCard from './components/AgendaCard';
@@ -7,27 +8,65 @@ import InfoSection from './components/InfoSection';
 function App() {
   // Dados da Agenda
   const agendaData = [
-    { dataDay: "terca", hora: "19:30h", dia: "Terça-feira", estudo:"Mis. Jailda", diretor: "Mazinha" },
-    { dataDay: "quarta", hora: "15:30h", dia: "Quarta-feira", titulo: "🙏 Culto de Oração", diretor: "Mis. Jailda" },
-    { dataDay: "quinta", hora: "19:00h", dia: "Quinta-feira", titulo: "Reunião dos ministérios Masc/Fem"},
-    { dataDay: "sexta", hora: "19:30h", dia: "Sexta-feira", titulo: "Culto de Oração", diretor:"Dc° Márcio", louvor: "Zenaide" },
-    { dataDay: "sabado", hora: "19:30h", dia: "Sábado", titulo:"Culto Jovem", matutino: "6:00h-7:00h  Matutino" },
     {
-      dataDay: "domingo", hora: "9:00h", dia: "Domingo - Manhã", titulo: "EBD", featured: true,
+      dataDay: "terca",
+      hora: "19:30h",
+      dia: "Terça-feira",
+      diretor: "Mis. Jailda",
+      estudo: "Mis. Jailda"
+    },
+    {
+      dataDay: "quarta",
+      hora: "15:30h",
+      dia: "Quarta-feira",
+      titulo: "🙏 Culto de Oração",
+      diretor: "Dalvinha"
+    },
+    {
+      dataDay: "quinta",
+      hora: "17:00h",
+      dia: "Quinta-feira",
+      titulo: "Bazar no Calçadão da COHAB"
+    },
+    {
+      dataDay: "sexta",
+      hora: "19:30h",
+      dia: "Sexta-feira",
+      titulo: "Culto de Oração",
+      diretor: "Dalvinha",
+      louvor: "Zenaide"
+    },
+    {
+      dataDay: "sabado",
+      hora: "6:00h às 7:00h",
+      dia: "Sábado",
+      titulo: "Culto Matutino",
+      matutino: "Não haverá Culto Jovem"
+    },
+    {
+      dataDay: "domingo",
+      hora: "9:00h",
+      dia: "Domingo - Manhã",
+      titulo: "EBD",
+      featured: true,
       extras: [
-        { label: "Dir", valor: "Mis. Jailda " },
-        { label: "Estudo/Templo", valor: "Mis. Jailda" },
-        { label: "Discipulado", valor: "Dc° Márcio" },
+        { label: "Dir", valor: "Aninha" },
+        { label: "Estudo", valor: "Júnior N." },
+        { label: "Discipulado", valor: "Mis. Jailda" },
       ]
     },
     {
-      dataDay: "domingo-noite", hora: "19:00h", dia: "Domingo - Noite", titulo: "Culto de Celebração", featured: true,
+      dataDay: "domingo-noite",
+      hora: "19:00h",
+      dia: "Domingo - Noite",
+      titulo: "Culto de Celebração",
+      featured: true,
       extras: [
-        { label: "Dir", valor: "Minist/Evangelismo" },
+        { label: "Dir", valor: "Dc° Márcio" },
         { label: "Mensagem", valor: "Mis. Jailda" }
       ]
     },
-  ]
+  ];
 
   const aniversariantes = [
     // Dias dos aniversarios das pessoas da igreja
@@ -54,7 +93,7 @@ function App() {
         </div>
         <h1>IBM do Ipsep</h1>
         <p className="subtitle">Agenda Semanal</p>
-        <div className="date-badge">07/12 a 13/12</div>
+        <div className="date-badge">14/12 a 20/12</div>
       </header>
 
       <main className="container">
@@ -66,7 +105,7 @@ function App() {
       </main>
 
       <InfoSection
-        titulo="Aniversariantes do Mês de Dzembro"
+        titulo="Aniversariantes do Mês de Dezembro"
         icone="🎂"
         itens={aniversariantes}
       />
@@ -76,7 +115,7 @@ function App() {
         itens={pedidosOracao}
       />
 
-      <Footer/>
+      <Footer />
     </div>
   );
 }
