@@ -12,35 +12,35 @@ function App() {
       dataDay: "terca",
       hora: "19:30h",
       dia: "Terça-feira",
-      diretor: "Mis. Jailda",
+      diretor: "Francisca",
       estudo: "Mis. Jailda"
     },
     {
       dataDay: "quarta",
       hora: "15:30h",
       dia: "Quarta-feira",
-      titulo: "🙏 Culto de Oração",
-      diretor: "Dalvinha"
+      titulo: "Bazar no calçadão da COHAB",
+      diretor: "Retornaremos na primeira quarta de janeiro."
     },
     {
       dataDay: "quinta",
       hora: "17:00h",
       dia: "Quinta-feira",
-      titulo: "Bazar no Calçadão da COHAB"
+      titulo: "Vespera de natal"
     },
     {
       dataDay: "sexta",
       hora: "19:30h",
       dia: "Sexta-feira",
-      titulo: "Culto de Oração",
-      diretor: "Dalvinha",
+      titulo: "Culto de oração",
+      diretor: "Isabele",
       louvor: "Zenaide"
     },
     {
       dataDay: "sabado",
       hora: "6:00h às 7:00h",
       dia: "Sábado",
-      titulo: "Culto Matutino",
+      titulo: "Não havera culto matutino",
       matutino: "Não haverá Culto Jovem"
     },
     {
@@ -50,7 +50,7 @@ function App() {
       titulo: "EBD",
       featured: true,
       extras: [
-        { label: "Dir", valor: "Aninha" },
+        { label: "Dir", valor: "Alex" },
         { label: "Estudo", valor: "Júnior N." },
         { label: "Discipulado", valor: "Mis. Jailda" },
       ]
@@ -62,7 +62,7 @@ function App() {
       titulo: "Culto de Celebração",
       featured: true,
       extras: [
-        { label: "Dir", valor: "Dc° Márcio" },
+        { label: "Dir", valor: "Ministerio Jovem" },
         { label: "Mensagem", valor: "Mis. Jailda" }
       ]
     },
@@ -93,7 +93,7 @@ function App() {
         </div>
         <h1>IBM do Ipsep</h1>
         <p className="subtitle">Agenda Semanal</p>
-        <div className="date-badge">14/12 a 20/12</div>
+        <div className="date-badge">21/12 a 27/12</div>
       </header>
 
       <main className="container">
