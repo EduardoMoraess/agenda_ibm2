@@ -17,31 +17,32 @@ function App() {
     },
     {
       dataDay: "quarta",
-      hora: "15:30h",
+      hora: "17:00h",
       dia: "Quarta-feira",
-      titulo: "Bazar no calçadão da COHAB",
-      diretor: "Retornaremos na primeira quarta de janeiro."
+      titulo: "Bazar no Calçadão da COHAB",
+      diretor: "Não haverá culto de oração à tarde. Retornaremos na primeira quarta de janeiro."
     },
     {
       dataDay: "quinta",
       hora: "17:00h",
       dia: "Quinta-feira",
-      titulo: "Vespera de natal"
+      titulo: "Véspera de Natal",
+      diretor: "Não haverá reunião dos ministérios."
     },
     {
       dataDay: "sexta",
       hora: "19:30h",
       dia: "Sexta-feira",
-      titulo: "Culto de oração",
+      titulo: "Culto de Oração",
       diretor: "Isabele",
       louvor: "Zenaide"
     },
     {
       dataDay: "sabado",
-      hora: "6:00h às 7:00h",
+      hora: "",
       dia: "Sábado",
-      titulo: "Não havera culto matutino",
-      matutino: "Não haverá Culto Jovem"
+      titulo: "Não haverá culto matutino",
+      matutino: "Retornaremos no 1º sábado de janeiro."
     },
     {
       dataDay: "domingo",
@@ -59,23 +60,23 @@ function App() {
       dataDay: "domingo-noite",
       hora: "19:00h",
       dia: "Domingo - Noite",
-      titulo: "Culto de Celebração",
+      titulo: "Culto de Natal",
       featured: true,
       extras: [
-        { label: "Dir", valor: "Ministerio Jovem" },
-        { label: "Mensagem", valor: "Mis. Jailda" }
+        { label: "Dir", valor: "Ministério Jovem" },
+        { label: "Palavra de encerramento", valor: "Mis. Jailda" }
       ]
     },
   ];
 
+  // Aniversariantes do mês
   const aniversariantes = [
-    // Dias dos aniversarios das pessoas da igreja
     { destaque: "15", texto: "Julia" },
     { destaque: "26", texto: "João Victor" },
   ];
 
+  // Pedidos de oração
   const pedidosOracao = [
-    // Pedidos de oração
     { destaque: "🇧🇷", texto: "Brasil" },
     { destaque: "👨‍👩‍👦‍👦", texto: "Familia" },
     { destaque: "📖", texto: "Pastores e Missionarios" },
@@ -89,8 +90,13 @@ function App() {
 
       <header className="main-header">
         <div className="logo">
-          <img src={logoIBM} alt="logoIBM" style={{ width: '300px' }} />
+          <img
+            src={logoIBM}
+            alt="logoIBM"
+            style={{ width: '300px' }}
+          />
         </div>
+
         <h1>IBM do Ipsep</h1>
         <p className="subtitle">Agenda Semanal</p>
         <div className="date-badge">21/12 a 27/12</div>
