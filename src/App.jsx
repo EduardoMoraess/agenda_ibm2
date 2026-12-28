@@ -1,4 +1,4 @@
-```jsx
+
 import './App.css';
 import logoIBM from './assets/logoIBM.png';
 import AgendaCard from './components/AgendaCard';
@@ -127,4 +127,3 @@ function App() {
 }
 
 export default App;
-```
