@@ -1,4 +1,4 @@
-
+```jsx
 import './App.css';
 import logoIBM from './assets/logoIBM.png';
 import AgendaCard from './components/AgendaCard';
@@ -12,22 +12,21 @@ function App() {
       dataDay: "terca",
       hora: "19:30h",
       dia: "Terça-feira",
-      diretor: "Francisca",
-      estudo: "Mis. Jailda"
+      titulo: "Culto de Oração",
+      diretor: "Mis. Jailda"
     },
     {
       dataDay: "quarta",
-      hora: "17:00h",
+      hora: "",
       dia: "Quarta-feira",
-      titulo: "Bazar no Calçadão da COHAB",
-      diretor: "Não haverá culto de oração à tarde. Retornaremos na primeira quarta de janeiro."
+      titulo: "Não haverá culto de oração",
+      diretor: "Retornaremos na próxima semana."
     },
     {
       dataDay: "quinta",
-      hora: "17:00h",
+      hora: "22:00h",
       dia: "Quinta-feira",
-      titulo: "Véspera de Natal",
-      diretor: "Não haverá reunião dos ministérios."
+      titulo: "Culto de Ano Novo na Sede"
     },
     {
       dataDay: "sexta",
@@ -46,25 +45,25 @@ function App() {
     },
     {
       dataDay: "domingo",
-      hora: "9:00h",
-      dia: "Domingo - Manhã",
-      titulo: "EBD",
+      hora: "7:00h",
+      dia: "Domingo",
+      titulo: "Confraternização da Igreja",
       featured: true,
       extras: [
-        { label: "Dir", valor: "Alex" },
-        { label: "Estudo", valor: "Júnior N." },
-        { label: "Discipulado", valor: "Mis. Jailda" },
+        { label: "Saída", valor: "7:00h" },
+        { label: "Destino", valor: "Shalom" },
+        { label: "Transporte", valor: "Iremos na Ducato" }
       ]
     },
     {
       dataDay: "domingo-noite",
       hora: "19:00h",
       dia: "Domingo - Noite",
-      titulo: "Culto de Natal",
+      titulo: "Culto de Celebração",
       featured: true,
       extras: [
-        { label: "Dir", valor: "Ministério Jovem" },
-        { label: "Palavra de encerramento", valor: "Mis. Jailda" }
+        { label: "Dir", valor: "Ministério Feminino" },
+        { label: "Mensagem", valor: "Mis. Jailda" }
       ]
     },
   ];
@@ -73,6 +72,7 @@ function App() {
   const aniversariantes = [
     { destaque: "15", texto: "Julia" },
     { destaque: "26", texto: "João Victor" },
+    { destaque: "30", texto: "Egleuma" },
   ];
 
   // Pedidos de oração
@@ -99,7 +99,7 @@ function App() {
 
         <h1>IBM do Ipsep</h1>
         <p className="subtitle">Agenda Semanal</p>
-        <div className="date-badge">21/12 a 27/12</div>
+        <div className="date-badge">28/12 a 03/01/27</div>
       </header>
 
       <main className="container">
@@ -127,3 +127,4 @@ function App() {
 }
 
 export default App;
+```
